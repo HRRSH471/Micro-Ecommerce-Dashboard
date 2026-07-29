@@ -6,7 +6,7 @@ services:
         - "80:80"
       environment:
         USER_HOST: 10.0.10.55
-        PROFILE_HOST: localhost
+        PROFILE_HOST: 10.0.9.120
         PRODUCT_HOST: localhost
         CART_HOST: localhost
         ORDER_HOST: localhost
